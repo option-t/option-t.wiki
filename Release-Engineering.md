@@ -1,0 +1,1 @@
+Our CI pipeline publish a npm package when we create a release from GitHub's Release page.
