@@ -1,1 +1,2 @@
-Our CI pipeline publish a npm package when we create a release from GitHub's Release page.
+- Use `make version_{major, minor, patch}` to create a release tag instead of `npm version {major, minor, patch}` to avoid an accident.
+- Our CI pipeline publish a npm package when we create a release from GitHub's Release page.
